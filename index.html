@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VocalNotes - Premium Speech-to-Text</title>
+    <!-- Google Fonts for Modern Typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <main class="app-container">
+        <header class="app-header">
+            <h1><i class="fa-solid fa-microphone-lines"></i> VocalNotes</h1>
+            <p>Capture your thoughts with voice or text.</p>
+        </header>
+
+        <section class="input-section glass-panel">
+            <div class="input-wrapper">
+                <button id="micBtn" class="mic-btn" aria-label="Start Voice Input" title="Click to speak">
+                    <i class="fa-solid fa-microphone"></i>
+                </button>
+                <textarea id="noteInput" placeholder="Start speaking or typing your note here..." rows="2"></textarea>
+                <button id="addBtn" class="add-btn hidden">
+                    <i class="fa-solid fa-plus"></i> Add
+                </button>
+            </div>
+            <div id="recordingStatus" class="status-indicator"></div>
+        </section>
+
+        <section class="controls-section glass-panel">
+            <div class="search-wrapper">
+                <i class="fa-solid fa-search search-icon"></i>
+                <input type="text" id="searchInput" placeholder="Search your notes...">
+            </div>
+            <div class="stats">
+                <span id="noteCount">0 Notes</span>
+            </div>
+        </section>
+
+        <section class="notes-section">
+            <div id="notesContainer" class="notes-grid">
+                <!-- Notes will be injected here dynamically -->
+            </div>
+            <div id="emptyState" class="empty-state">
+                <i class="fa-regular fa-note-sticky"></i>
+                <p>No notes found. Create your first note above!</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
